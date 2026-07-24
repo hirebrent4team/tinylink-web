@@ -28,8 +28,17 @@ across reloads instead.
 npm test
 ```
 
-Vitest plus React Testing Library, jsdom environment. The api.ts tests
-mock global fetch rather than hitting a real server.
+Vitest plus React Testing Library, jsdom environment. Every module and
+component has its own test file: the API client (mocking global
+fetch), localStorage persistence, and all three components including
+App itself (mocking the API layer, using jsdom's real localStorage).
+
+Tests are written to be falsifiable, not tautological: App's tests
+assert that a created link is actually persisted to localStorage (not
+just present in component state), that a failed refresh shows the
+real server error message, and that delete actually empties the list
+back to the empty state - each a concrete claim that fails if the
+underlying wiring breaks.
 
 ## Build
 
