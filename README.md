@@ -1,6 +1,8 @@
 # tinylink-web
 
-Admin UI for the tinylink URL shortener API. React, TypeScript, Vite.
+Admin UI for the
+[tinylink](https://github.com/hirebrent4team/tinylink) URL shortener
+API. React, TypeScript, Vite.
 
 ## Running it
 
@@ -47,3 +49,12 @@ npm run build
 ```
 
 Type-checks with tsc, then bundles with Vite.
+
+## Other projects in this portfolio
+
+- [ratelimit](https://github.com/hirebrent4team/ratelimit) - Go. Rate limiting middleware library, token bucket and sliding window.
+- [tinylink](https://github.com/hirebrent4team/tinylink) - Node/Express/SQLite. URL shortener REST API.
+- [disc-shard](https://github.com/hirebrent4team/disc-shard) - Rust. CSV and JSON data wrangling CLI.
+- [k8s-terraform-demo](https://github.com/hirebrent4team/k8s-terraform-demo) - Terraform/Helm/Kubernetes. Terraform-managed Helm release, tested on an ephemeral cluster.
+- [customer-churn-ml](https://github.com/hirebrent4team/customer-churn-ml) - Python/scikit-learn. Churn prediction pipeline with a reproducible train and predict CLI.
+- [local-rag](https://github.com/hirebrent4team/local-rag) - Python. Retrieval-augmented generation pipeline that runs entirely offline.
