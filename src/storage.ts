@@ -26,7 +26,7 @@ export function loadSettings(): Settings {
   try {
     return JSON.parse(raw);
   } catch {
-    return defaultSettings();
+    return defaultSettings(); // corrupt storage, reset
   }
 }
 

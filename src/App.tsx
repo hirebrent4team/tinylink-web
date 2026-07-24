@@ -22,7 +22,7 @@ export function App() {
 
   async function handleCreate(url: string) {
     const created = await createLink(settings.baseUrl, settings.apiKey, url);
-    updateLinks([created, ...links]);
+    updateLinks([created, ...links]); // newest first
   }
 
   async function handleRefresh(code: string) {

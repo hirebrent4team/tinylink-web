@@ -22,7 +22,7 @@ async function request<T>(
   const { apiKey, headers, ...rest } = options;
   const res = await fetch(`${baseUrl}${path}`, {
     ...rest,
-    credentials: 'omit',
+    credentials: 'omit', // header auth only, no cookies
     headers: {
       'content-type': 'application/json',
       ...(apiKey ? { 'x-api-key': apiKey } : {}),
@@ -41,7 +41,7 @@ async function request<T>(
     throw new ApiError(res.status, message);
   }
 
-  if (res.status === 204) return undefined as T;
+  if (res.status === 204) return undefined as T; // delete has no body
   return res.json();
 }
 
