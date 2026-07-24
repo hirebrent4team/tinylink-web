@@ -1,0 +1,67 @@
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 720px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  color: #1a1a1a;
+}
+
+.app label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.app input {
+  display: block;
+  width: 100%;
+  padding: 0.4rem;
+  margin-top: 0.2rem;
+  box-sizing: border-box;
+}
+
+.settings-form,
+.link-form {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.link-form {
+  display: flex;
+  gap: 0.5rem;
+  align-items: flex-start;
+}
+
+.link-form input {
+  flex: 1;
+}
+
+table.link-list {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.link-list th,
+.link-list td {
+  text-align: left;
+  padding: 0.4rem;
+  border-bottom: 1px solid #eee;
+  font-size: 0.9rem;
+}
+
+.link-list .target {
+  max-width: 260px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.error {
+  color: #b00020;
+}
+
+.empty {
+  color: #666;
+}
